@@ -12,7 +12,7 @@ Example: convert_temp(0) -> 32
 def convert_temp(celsius: float) -> float:
 ---------------------------
 
-# Function to merge two sorted lists into a single sorted list
+Function to merge two sorted lists into a single sorted list
 def merge_sorted_lists(list1: List[int], list2: List[int]) -> List[int]:
 
 and run it in main 
