@@ -30,3 +30,13 @@ and run it in main
 ----------
  Class to represent a geometric shape and calculate area
 
+-----------
+def factorial(n: int) -> int:
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    return result
+
+Refactor this code to use a recursive approach for calculating the factorial
+
+
