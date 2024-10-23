@@ -16,3 +16,17 @@ Function to merge two sorted lists into a single sorted list
 def merge_sorted_lists(list1: List[int], list2: List[int]) -> List[int]:
 
 and run it in main 
+
+---------------
+Function to calculate the area of a rectangle
+def area_of_rectangle(length: float, width: float) -> float:
+
+and run it in main 
+
+----------
+Function to calculate the area of a circle
+and run it in main 
+
+----------
+ Class to represent a geometric shape and calculate area
+
