@@ -42,5 +42,7 @@ Refactor this code to use a recursive approach for calculating the factorial
 -----------
 Create a Python generator function named fibonacci_generator that efficiently yields values of the Fibonacci sequence
 
+-----------
+create function to add 2 numbers
 
 
