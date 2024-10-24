@@ -53,3 +53,6 @@ Write a function to calculate the average of a list of numbers
 2- git status // To list changes in files 
 3- git add . / filename //to add files in staging area 
 4- git push // to push the code to the repo 
+
+
+ssh-keygen -t ed25519 -C "mohammad.shabaan@gmail.com"
