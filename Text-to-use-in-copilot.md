@@ -56,3 +56,10 @@ Write a function to calculate the average of a list of numbers
 
 
 ssh-keygen -t ed25519 -C "mohammad.shabaan@gmail.com"
+
+--------
+create function to reserve string 
+--------
+
+Create a simple to-do list application in Python that allows users to add tasks, view tasks, and mark them as complete.
+
