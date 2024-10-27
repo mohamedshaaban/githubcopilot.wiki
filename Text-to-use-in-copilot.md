@@ -68,3 +68,6 @@ describe this project
 -------
 write comments for file filename
 
+-------
+create todo list and apply solid principles
+
