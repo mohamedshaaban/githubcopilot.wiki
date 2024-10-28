@@ -70,4 +70,7 @@ write comments for file filename
 
 -------
 create todo list and apply solid principles
+-------
+Create a function that adds two numbers and print them
+
 
