@@ -76,6 +76,8 @@ Create a function that adds two numbers and print them
 ------
 Load and preprocess dataset.
 
+------
+View the loaded DataFrame 
 
 
 
