@@ -73,4 +73,10 @@ create todo list and apply solid principles
 -------
 Create a function that adds two numbers and print them
 
+------
+Load and preprocess dataset.
+
+
+
+
 
