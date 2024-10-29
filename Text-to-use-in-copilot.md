@@ -79,6 +79,14 @@ Load and preprocess dataset.
 ------
 View the loaded DataFrame 
 
+---------
+// Add services to the container.
+builder.Services.AddControllersWithViews();
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+{
+    options.UseSqlServer("Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=Amamn;Integrated Security=True");
+});
+
 
 
 
